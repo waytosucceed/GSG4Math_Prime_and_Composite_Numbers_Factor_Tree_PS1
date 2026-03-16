@@ -1,0 +1,197 @@
+{
+  "heading": "GSG4_Prime and Composite Facts",
+  "topics": [
+    {
+      "heading": "Prime and Composite Facts",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Look at the following numbers and fill in the blank box:<br> <img width='45%' src='./assests/images/1.png'><br>Total Number of prime numbers = ______"
+    ],
+    "input": [""],
+    "answer": ["3"]
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Look at the following numbers and fill in the blank box:<br> <img width='45%' src='./assests/images/2.png'><br>Total Number of composite numbers = ______"
+    ],
+    "input": [""],
+    "answer":["3"] 
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "How many prime numbers are there between <b>30 and 40</b>?"
+    ],
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "How many composite numbers are there between <b>40 and 50</b>?"
+    ],
+    "options": [
+      { "text": "9" },
+      { "text": "8" },
+      { "text": "7" },
+      { "text": "6" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Which list contains exactly <b>two prime numbers</b>?"
+    ],
+    "options": [
+      { "text": "11, 14, 16" },
+      { "text": "17, 19, 21" },
+      { "text": "22, 23, 24" },
+      { "text": "25, 27, 29" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Which list contains exactly <b>two composite numbers</b>?"
+    ],
+    "options": [
+      { "text": "18, 20, 23" },
+      { "text": "29, 31, 33" },
+      { "text": "34, 35, 36" },
+      { "text": "37, 39, 41" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Which statement is <b>false</b>?"
+    ],
+    "options": [
+      { "text": "2 is a prime number." },
+      { "text": "1 is a composite number." },
+      { "text": "5 is a prime number." },
+      { "text": "11 is a prime number." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Which statement is <b>false</b>?"
+    ],
+    "options": [
+      { "text": "9 is a composite number." },
+      { "text": "15 is a composite number." },
+      { "text": "17 is a composite number." },
+      { "text": "21 is a composite number." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Which of the following numbers is <b>even and composite</b>?"
+    ],
+    "options": [
+      { "text": "2" },
+      { "text": "8" },
+      { "text": "13" },
+      { "text": "17" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Which of the following numbers is <b>odd and prime</b>?"
+    ],
+    "options": [
+      { "text": "15" },
+      { "text": "21" },
+      { "text": "27" },
+      { "text": "23" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Look at the following numbers:<br> <img width='45%' src='./assests/images/3.png'><br>Which statement is correct?"
+    ],
+    "options": [
+      { "text": "All numbers are prime." },
+      { "text": "All numbers are composite." },
+      { "text": "Some numbers are prime." },
+      { "text": "Only one number is composite." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Look at the following numbers:<br> <img width='45%' src='./assests/images/4.png'><br>Which statement is correct?"
+    ],
+    "options": [
+      { "text": "All numbers are prime." },
+      { "text": "Only one number is composite." },
+      { "text": "All numbers are composite." },
+      { "text": "No numbers are prime." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "There are <b>13 oranges</b>.<br>Ava says 13 oranges can be divided into equal groups of 3.<br>Liam says 13 oranges cannot be divided into equal groups with more than one orange in each group.<br>Who is correct?"
+    ],
+    "options": [
+      { "text": "Ava" },
+      { "text": "Liam" },
+      { "text": "Both Ava and Liam" },
+      { "text": "Neither of them" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "There are <b>18 markers</b>.<br>Noah says 18 markers can be divided into equal groups of 6.<br>Mia says 18 markers cannot be divided into equal groups with more than one marker in each group.<br>Who is correct?"
+    ],
+    "options": [
+      { "text": "Noah" },
+      { "text": "Mia" },
+      { "text": "Both Noah and Mia" },
+      { "text": "Neither of them" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Which of the following numbers satisfies all of these conditions?<br>The number is between<b> 40 and 50</b>.<br>The number is prime.<br>The sum of its digits is <b>7</b>"
+    ],
+    "options": [
+      { "text": "41" },
+      { "text": "47" },
+      { "text": "43" },
+      { "text": "49" }
+    ],
+    "answer": 2
+  }
+]
+
+
+    }
+  ]
+}
